@@ -1,5 +1,5 @@
-|[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)
-|---|---|---|---|
+|[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)|
+|---|---|---|---|---|
 
 Nesta página irá ficar o básico da sintaxe de java como:
 
