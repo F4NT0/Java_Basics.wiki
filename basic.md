@@ -1,7 +1,7 @@
 |[Home](Home)|[_Básico_](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)|
 |---|---|---|---|---|
 
-|[linguagem](basis_ling)|[Controles](Controles)|[UML](info_uml)|[Classes](class)|[Arrays](arrays)
+|[linguagem](basis_ling)|[Controles](Controles)|[Métodos](method)|[Classes](class)|[Arrays](arrays)
 |---|---|---|---|---|
 
 # Bem vindo ao Básico da linguagem Java 
