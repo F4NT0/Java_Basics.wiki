@@ -1,8 +1,8 @@
 |[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[_Orientação a Objetos_](OO)|
 |---|---|---|---|---|
 
-|[Getters e Setters](get_set)|[Listas](list)|[Genéricos](genericos)|[Modelagem de Classes](class_oo)
-|---|---|---|---|
+|[Modelagem de Classe](model_class)
+|---|
 
 # Bem vindo a Parte de Orientação a Objetos
 
