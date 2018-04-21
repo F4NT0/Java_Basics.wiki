@@ -1,5 +1,5 @@
-|[Home](Home)|[_Básico_](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)|
-|---|---|---|---|---|
+|[Home](Home)|[Básico](basic)|[Avançado](avanc)|[Orientação a Objetos](OO)
+|---|---|---|---|
 
 |[linguagem](basis_ling)|[Controles](Controles)|[Métodos](method)|[Classes](class)|[Arrays](arrays)
 |---|---|---|---|---|
