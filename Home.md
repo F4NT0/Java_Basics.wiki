@@ -1,4 +1,6 @@
 |[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)|
 |---|---|---|---|---|
 
-Nesta página irá ficar informações e curiosidades da Linguagem Java
+# Bem vindo a Wiki de Informações da Linguagem Java
+
+![alt text]()
