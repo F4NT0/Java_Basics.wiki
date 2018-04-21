@@ -99,12 +99,35 @@ public ClasseTeste(int numero,String palavra,OutraClasse objeto){
   this.palavra = palavra;
   this.objeto = objeto;
 }
+
+//Getters:
+
+public int getNumero(){return numero;}
+
+public String getPalavra(){return palavra;}
+
+public OutraClasse getObjeto(){return objeto;}
+
+//Setters:
+
+public void setNumero(int numero){this.numero = numero;}
+
+public void setPalavra(String palavra){this.palavra = palavra;}
+
+public void setObjeto(OutraClasse objeto){this.objeto = objeto;}
+
+//toString:
+
+@Override
+
+public String toString(){
+
+return getNumero() + " " + getPalavra() + " " + getObjeto();
+
+// pode também chamar direto as variáveis: return numero + " " + palavra + " " + objeto;
+
+}
   
-
-
-
-
 }
 
 ```
-
