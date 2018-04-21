@@ -1,17 +1,11 @@
-|[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)|
+|[Home](Home)|[_Básico_](basic)|[Classes](class)|[Objetos](objects)|[Orientação a Objetos](OO)|
 |---|---|---|---|---|
 
-|Básico da Linguaguem](Básico da Linguagem)|[Controles](Controles)|[UML](Informação sobre UML)|[Classes](Classes)|[Arrays](Arrays)
+|[linguagem](basis_ling)|[Controles](Controles)|[UML](info_uml)|[Classes](class)|[Arrays](arrays)
 |---|---|---|---|---|
 
-Nesta página irá ficar o básico da sintaxe de java como:
+# Bem vindo ao Básico da linguagem Java 
 
-* comentários
-* Variáveis e Constantes
-* Operadores
-* Controle de Fluxo
-* Controle de Repetição
-* Informação de UML
-* Classes
-* Objetos
-* Arrays
+## utilize a segunda barra de Menus para a info que deseja
+
+![alt text](http://jasonw.net/wp-content/uploads/2013/05/java-dealwithit.gif)
