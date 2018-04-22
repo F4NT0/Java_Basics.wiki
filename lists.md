@@ -118,7 +118,7 @@ numero.set(1,valor4); // sai o valor1 e entra o valor4
     * se pode remover um elemento de uma posição especifica
     * todos os elementos dessa primeira opção depois são subtraidos um valor de seus indices
     * se pode remover um elemento de uma posição e o programa responde true ou false se tinha o elemento
-    * utiliza os Métodos de remove(), que são dois que existem no pacote ArrayList
+    * utiliza os Métodos de **remove()**, que são dois que existem no pacote ArrayList
 
 ```java
 //iniciando um ArrayList
