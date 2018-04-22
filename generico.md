@@ -1,4 +1,4 @@
-|[Retornar](return)
+|[Retornar](OO)
 |---|
 
 # Classes Genéricas:
