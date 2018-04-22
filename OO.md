@@ -10,8 +10,8 @@
 
 Materias de POO:
 * Modelando Classes
-* Listas
-* Genéricos
+* Classes Genéricas
+* Listas(ArrayList)
 * Sobrecarga
 * Coleções
 * Métodos de Classe
