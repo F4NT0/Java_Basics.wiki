@@ -1,5 +1,5 @@
-|[Home](Home)|[Básico](basic)|[_Orientação a Objetos_](OO)
-|---|---|---|
+|[Home](Home)|[Básico](basic)|[Orientação a Objetos](OO)|[Info para Terminais](terminal)
+|---|---|---|---|
 
 # Bem vindo a Parte de Orientação a Objetos
 
