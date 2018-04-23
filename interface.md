@@ -31,7 +31,7 @@ public class TesteDeClasse implements Imprimivel{
 ```
 
 # Interfaces da API java
-
+### Comparadores
 * A API java utiliza extensivamente interfaces em diversas situações
 * Usei duas Interfaces dela até agora: a **Comparable** e a **Comparator**
 ```java
@@ -62,7 +62,7 @@ nomeArray.sort((nomeClasse c1, nomeClasse c2) -> {
   ... código de ordenação ...
 }
 ```
-* **Exemplo: **
+* **Exemplo:**
 ```java
 //classe de teste:
 
@@ -115,6 +115,7 @@ vetor.add(t1);
 vetor.add(t2);
 
 // Método de Ordenação usando o Método static da classe de interface
+// o método comparing() é um método static da Classe interface Comparator
 
 public void ordenaValor(){
  vetor.sort(Comparator.comparing(a -> a.getValor()));
@@ -140,4 +141,16 @@ public String getNome(){...}
 
 //utilizando a ordenação:
  vetor.sort(Comparator.comparing(TesteClasse::getValor).thenComparing(TesteClasse::getNome));
+```
+
+# Métodos default em interfaces
+
+* Há um terceiro tipo de método disponivel em Interfaces, o **Método Default**
+* Foi criado para que fosse possivel estender uma interface já existente
+* Se estende uma interface existente sem a necessidade de alterar todas as classes que a implementam
+* Os métodos default exigem que já exista uma chamada de método anterior
+* Nós vimos um método default na ultima parte da matéria que é o método thenComparing() da Classe Interface
+```java
+vetor.sort(Comparator.comparing(TesteClasse::getValor).thenComparing(TesteClasse::getNome));
+//o método thenComparing necessita que tenha sido feito a chamada de método do comparing()
 ```
