@@ -1,25 +1,20 @@
 |[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[_Orientação a Objetos_](OO)|
 |---|---|---|---|---|
 
-|[Modelagem de Classe](model_class)|[Genéricos](generico)|[Listas](lists)|[sobre Static](sob_Static)|[Interface](interface)|[Herança](heranca)|[Classes Abstratas](abstract)|[Polimorfismo](polimorfism)
-|---|---|---|---|---|---|---|---|
+|[Classes Abstratas](abstract)|[Polimorfismo](polimorfism)
+|---|---|
 
 # Bem vindo a Parte de Orientação a Objetos
 
 ## para fazer sentido essa parte, deve se fazer todo o Básico antes!
 
 Materias de POO:
-* Modelando Classes
-* Classes Genéricas
-* Listas(ArrayList)
-* Sobrecarga (na Página sobre Static)
+* [Modelagem Básica de uma Classe Orientada a Objetos](https://github.com/F4NT0/Java_Basics/wiki/model_class)
+* [Classes Genéricas](https://github.com/F4NT0/Java_Basics/wiki/generico)
+* [Listas](https://github.com/F4NT0/Java_Basics/wiki/lists)
+* [Sobrecarga,Métodos e Atributos de Classes](https://github.com/F4NT0/Java_Basics/wiki/sob_Static)
 * Coleções 
-* Métodos de Classe (na Página sobre Static)
-* Atributos de Classe (na página sobre Static)
-* Interfaces
-* Comparadores(na página sobre interfaces)
-* Métodos Statics em Interfaces(na página sobre interfaces)
-* Métodos Default em Interfaces(na página sobre interfaces)
-* Herança
+* [Interface,Comparadores,Métodos Statics,Métodos Default,Ordenação](https://github.com/F4NT0/Java_Basics/wiki/interface)
+* [Heranças](https://github.com/F4NT0/Java_Basics/wiki/heranca)
 * Classes Abstratas
 * Polimorfismo
