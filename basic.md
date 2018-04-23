@@ -1,4 +1,4 @@
-|[Home](Home)|[Básico](basic)|[Avançado](avanc)|[Orientação a Objetos](OO)
+|[Home](Home)|[Básico](basic)|[Orientação a Objetos](OO)|[Info para Terminais](terminal)
 |---|---|---|---|
 
 |[linguagem](basis_ling)|[Controles](Controles)|[Métodos](method)|[Classes](class)|[Arrays](arrays)
