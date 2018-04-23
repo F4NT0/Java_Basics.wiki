@@ -1,8 +1,8 @@
 |[Home](Home)|[Básico](basic)|[Classes](class)|[Objetos](objects)|[_Orientação a Objetos_](OO)|
 |---|---|---|---|---|
 
-|[Modelagem de Classe](model_class)|[Genéricos](generico)|[Listas](lists)|[sobre Static](sob_Static)|[Interface](interface)
-|---|---|---|---|---|
+|[Modelagem de Classe](model_class)|[Genéricos](generico)|[Listas](lists)|[sobre Static](sob_Static)|[Interface](interface)|[Herança](heranca)
+|---|---|---|---|---|---|
 
 # Bem vindo a Parte de Orientação a Objetos
 
@@ -17,7 +17,7 @@ Materias de POO:
 * Métodos de Classe (na Página sobre Static)
 * Atributos de Classe (na página sobre Static)
 * Interfaces
-* Comparadores
-* Métodos Statics em Interfaces
-* Métodos Default em Interfaces
+* Comparadores(na página sobre interfaces)
+* Métodos Statics em Interfaces(na página sobre interfaces)
+* Métodos Default em Interfaces(na página sobre interfaces)
 * Herança
