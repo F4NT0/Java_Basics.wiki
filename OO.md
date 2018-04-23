@@ -6,6 +6,8 @@
 
 # Bem vindo a Parte de Orientação a Objetos
 
+![alt text](https://2.bp.blogspot.com/-1_IMIRP7sSE/WiycSW1r8PI/AAAAAAAAAcQ/CdYJmO67XUg7VkFkty4CQysYanZOomAcgCLcBGAs/s1600/Object-Oriente-Programming-Explained-With-Java-Examples-Using-Netbeans.jpg)
+
 ## para fazer sentido essa parte, deve se fazer todo o Básico antes!
 
 Materias de POO:
