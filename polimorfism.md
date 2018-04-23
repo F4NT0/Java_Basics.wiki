@@ -24,6 +24,7 @@
 * Agora o método escolhido se dá em tempo de execução e não mais em tempo de compilação
 * A escolha de qual método será chamado depende do tipo do objeto que recebe a mensagem
 * Também foi apresentado na Parte sobre [Herança](https://github.com/F4NT0/Java_Basics/wiki/heranca)
+* Também foi apresentado na Parte sobre [Classes Abstratas](https://github.com/F4NT0/Java_Basics/wiki/abstract)
 ```java
 //esse caso é quando fazemos Override de métodos nas SubClasses
 //exemplo feito até agora: toString()
