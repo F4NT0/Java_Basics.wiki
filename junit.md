@@ -1,6 +1,6 @@
 |[Retornar](OO)
 
-# A ferramente do Junit
+# A ferramenta Junit
 
 * Junit é uma forma de fazer Teste Unitário
    * Teste Unitário é todo baseado na construção de Classes Driver
