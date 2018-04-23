@@ -16,5 +16,5 @@ Materias de POO:
 * Coleções 
 * [Interface,Comparadores,Métodos Statics,Métodos Default,Ordenação](https://github.com/F4NT0/Java_Basics/wiki/interface)
 * [Heranças](https://github.com/F4NT0/Java_Basics/wiki/heranca)
-* Classes Abstratas
+* [Classes Abstratas](https://githun.com/F4NT0/Java_Basics/wiki/abstract)
 * Polimorfismo
