@@ -13,8 +13,7 @@ Materias de POO:
 * [Classes Genéricas](https://github.com/F4NT0/Java_Basics/wiki/generico)
 * [Listas](https://github.com/F4NT0/Java_Basics/wiki/lists)
 * [Sobrecarga,Métodos e Atributos de Classes](https://github.com/F4NT0/Java_Basics/wiki/sob_Static)
-* Coleções 
 * [Interface,Comparadores,Métodos Statics,Métodos Default,Ordenação](https://github.com/F4NT0/Java_Basics/wiki/interface)
 * [Heranças](https://github.com/F4NT0/Java_Basics/wiki/heranca)
 * [Classes Abstratas](https://github.com/F4NT0/Java_Basics/wiki/abstract)
-* Polimorfismo
+* [Polimorfismo](https://github.com/F4NT0/Java_Basics/wiki/polimorfism)
