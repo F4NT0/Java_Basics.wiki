@@ -11,6 +11,6 @@
 * [Classes em Java](https://github.com/F4NT0/Java_Basis/wiki/class)
 * [Vetores](https://github.com/F4NT0/Java_Basis/wiki/arrays)
 * [Objetos em Java](https://github.com/F4NT0/Java_Basis/wiki/objects)
-* [Unified Modeling Language(UML)](https://github.com/F4NT0/Java_Basis/wiki/uml)
+* [Unified Modeling Language(UML)](https://github.com/F4NT0/Java_Basics/wiki/uml)
 
 ![alt text](https://i.imgur.com/gVjjOHd.gif)
