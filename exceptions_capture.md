@@ -78,4 +78,6 @@ catch (ArrayIndexOutOfBoundsException e){
 
 ## Propagando Exceções
 
-
+Pode-se delegar o tratamento de uma exceção para a porção de código do programa que chamou um método que gerou a exceção.
+* Se for uma exceção não verificada, não é preciso fazer nada, se a exceção não for capturada,ela será tratada no método anterior, e assim por diante
+* Se for uma exceção verificada, é preciso obrigatóriamente capturá-la ou utilizar a cláusula throws na definição do método, que delega a captura para o chamador.
