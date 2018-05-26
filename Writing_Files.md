@@ -53,3 +53,14 @@ Criamos no Exemplo acima um _BufferedWriter_ através do método Files.newBuffer
 
 ## Escrevendo um arquivo .csv
 
+Irei utilizar o arquivo .csv para mostrar como se escreve em um arquivo de texto formatado, que são Strings separadas por um caractere específico(Vírgula ou ponto e Vírgula).
+
+Imagine que tenha uma classe, onde tenha entr
+
+```java
+//Iremos colocar as informações em um arquivo .txt em formato em .csv
+Paths path1 = Paths.get("dados.txt");
+try (PrintWriter writer = new PrintWriter(Files.newBufferedWriter(path1, Charset.forName("utf8")))){
+ writer.format("%s;%s;%s%n", p.getNome(), p.getData(), p.getCPF());
+}
+```
