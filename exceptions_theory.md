@@ -33,3 +33,13 @@ Exceções são objetos que indicam a ocorrência de um evento anormal. Java der
 
 * Error - para indicar uma condição anormal fora do escopo da aplicação e que não pode ser tratado(erros internos da máquina virtual,falta de memória,etc...)
 
+![](https://3.bp.blogspot.com/-j8y3jyEkRKg/WDCVASlGsoI/AAAAAAAADQ8/oTdt8ty-emUBcNuzVzXpZKpTU2nGWeVrACLcB/s1600/ExceptionClassHierarchy.png)
+
+Existem dois tipos de exceções derivadas de Exception:
+   1. **Exceções Verificadas(Checked)**: São situações que estão fora do controle do programa, mas que podem antecipar e nos recuperarmos a partir delas.
+   
+Exemplo: Ao tentar abrir um arquivo que não existe(_FileNotFoundException_). Esse tipo de exceção obrigatóriamente deve ser tratado e é inclusive verificado em tempo de compilação. Java considera que qualquer classe derivada de Exception(menos RuntimeException) é uma exceção verificada.
+
+  2. **Exceções não verificadas (unchecked)**: São normalmente causadas por programação incorreta da própria aplicação.
+
+Exemplo: tentar acessar um elemento fora dos limits de uma _array_, ou acessando métodos a partir de uma referência null. _São todas as classes derivadas de **RuntimeException**_. A API de Java utiliza extensivamente esses tipos de exceções. Não precisam necessariamente ser tratadas mas se não forem, o programa irá terminar com um erro.
