@@ -17,6 +17,8 @@
 * [Polimorfismo](https://github.com/F4NT0/Java_Basics/wiki/polimorfism)
 * [Como Funciona o Diagrama de Classes do UML](https://github.com/F4NT0/Java_Basics/wiki/uml)
 * [A ferramenta Junit](https://github.com/F4NT0/Java_Basics/wiki/junit)
+* [Teoria de como Funcionam Exceções](https://github.com/F4NT0/Java_Basics/wiki/exceptions_theory)
+* [Aplicação de Exceções](https://github.com/F4NT0/Java_Basics/wiki/exceptions_capture)
 
 ![alt text](https://2.bp.blogspot.com/-1_IMIRP7sSE/WiycSW1r8PI/AAAAAAAAAcQ/CdYJmO67XUg7VkFkty4CQysYanZOomAcgCLcBGAs/s1600/Object-Oriente-Programming-Explained-With-Java-Examples-Using-Netbeans.jpg)
 
