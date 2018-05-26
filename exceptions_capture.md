@@ -51,3 +51,10 @@ finally{
 ```  
 Então o seguinte código funciona assim:
 ![](https://www.protechtraining.com/static/bookshelf/java_fundamentals_tutorial/images/TryCatchFinally.png.pagespeed.ce.Yp3kGa30QM.png)
+
+A exceção para no exato ponto de origem da exceção, a máquina virtual procura pelo primeiro bloco catch que se encaixa com a exceção, se encontrar ele trata a exceção e vai para o finally ou ele vai direto para o finally.
+
+É uma excelente idéia tratar exceção por exceção de vez de todas ao mesmo tempo, onde que se tratar todas ao mesmo tempo não tem como saber qual é a exceção exata que ocorreu o imprevisto.
+
+## Entendendo melhor o finally
+
