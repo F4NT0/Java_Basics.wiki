@@ -81,3 +81,43 @@ catch (ArrayIndexOutOfBoundsException e){
 Pode-se delegar o tratamento de uma exceção para a porção de código do programa que chamou um método que gerou a exceção.
 * Se for uma exceção não verificada, não é preciso fazer nada, se a exceção não for capturada,ela será tratada no método anterior, e assim por diante
 * Se for uma exceção verificada, é preciso obrigatóriamente capturá-la ou utilizar a cláusula throws na definição do método, que delega a captura para o chamador.
+
+Eis um caso de uma exceção verificada:
+
+```java
+public void gravaList() throws IOException {
+ PrintWriter arq = new PrintWriter(new FileWriter("texto.txt"));
+ for(int i = 0 ; i < lista.size(); i++){
+  arq.println(lista.get(i));
+ }
+}
+```
+Neste exemplo, sabe-se que o construtor de FileWriter pode gerar uma exceção _IOException_, que é verificada, ou seja, deve ser obrigatoriamente capturada ou propagada. Caso contrário, o compilador acusará **erro de compilação**, por isso é incluida a cláusula throws. Com isso, o tratamento da exceção deverá ser realizado pelo método que chama a gravaLista().
+
+## Gerando Exceções
+
+Qualquer exceção pode ser gerada através do comando **throw**. É possível gerar uma exceção da API Java ou até criar uma exceção própria. Como exceções são Objetos,precisamos criar um novo objeto que é uma instância do tipo de exceção desejada
+
+* Uma aplicação disso é indicar a ocorrência de erros no construtor de uma classe: é a **Única forma** de informar que houve algum problema lá.
+* A API Java define alguns tipos de exceções mais genéricas, que podem ser utilizadas se for o caso:
+   * _IllegalArgumentException_: indica um parâmetro inválido em um método
+   * _IllegalStateException_: indica um estado inválido para executar uma operação
+   * _UnsupportedOperationException_: indica que a operação não pode ser realizada pelo método
+
+Vamos pegar como exemplo uma classe Circulo, onde no construtor ele recebe um raio, uma exceção nesse caso é o raio ser zero, o que não pode acontecer:
+
+```java
+public class Circulo
+{
+ private double raio;
+
+ public Circulo(double raio){
+   if(raio <= 0){
+     throw new IllegalArgumentException("Raio não pode ser menor ou igual a Zero!"); 
+   }else{
+      this.raio = raio;
+    }
+ }
+//...
+}
+``` 
