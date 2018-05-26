@@ -25,3 +25,11 @@ O tratamento de exceções de Java envolve dois conceitos importantes:
 
 Em resumo, a idéia com o tratamento de exceções é anecipar os possiveis problemas, e tentar resolvê-los, de forma que situações de erro possam ser revertidas.
 
+## Hierarquia de Exceções
+
+Exceções são objetos que indicam a ocorrência de um evento anormal. Java deriva objetos que indicam exceções a partir da Classe Throwable, esta por sua vez possui duas Subclasses imediatas.
+
+* Exception: Para indicar ocorrências de eventos que causam um disturbio no fluxo normal de execução de uma operação e podem ser tratados
+
+* Error - para indicar uma condição anormal fora do escopo da aplicação e que não pode ser tratado(erros internos da máquina virtual,falta de memória,etc...)
+
