@@ -1,3 +1,6 @@
+[Retornar](OO)
+|---|
+
 # Fluxo de dados em Java
 
 Criar um bom sistema de Entrada e Saída é uma das tarefas mais delicadas na programação, pois há diversas abordagens diferentes. Além disso, é necessário tratar várias origens e destinos para os dados. Finalmente, há vários modos de acesso: Sequencial,Aleatório,com ou sem _buffer_,por palavras,binário,etc..
