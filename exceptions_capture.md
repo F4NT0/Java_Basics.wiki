@@ -1,0 +1,53 @@
+[Retornar](OO)
+|---|
+
+# Capturando Exceções
+
+Para capturar e tratar exceções, utiliza-se o bloco de comandos **try...catch...finally** como abaixo:
+
+```java
+try
+{
+ //código que pode gerar exceções
+}
+catch(Exception e)
+{
+ //código que trata exceção
+}
+finally
+{
+ //tratamento geral
+}
+```
+
+* **try{}**: Estão colocados os comandos que podem provocar o lançamento de uma exceção.
+* **catch{}**: É o bloco que trata das exceções do try, podem ser capturados em mais de um catch ao mesmo tempo.
+* **finally()**: É onde contém o código a ser executado, independente dos outros comandos, é opcional, mas quando presente é sempre executado, não importa o que aconteca no código.
+
+## Como funciona a Captura
+
+A captura funciona da seguinte forma: Uma vez lançada, uma exceção capturada no bloco try procura por uma cláusula catch capaz de referência-la e tratá-la. Se não houver, o programa irá parar com erro.
+
+Uma cláusula catch pode referenciar qualquer exceção do tipo que declara ou derivadas.Além disso, um único bloco try pode ter várias cláusulas catch. Nesse caso a ordem em que as cláusulas catch aparecem importa: as exceções mais genéricas devem ser tratadas após as mais específicas.
+
+Irei mostrar como o Código abaixo funciona:
+
+```java
+try{
+ //Faz algo que pode fazer as exceções X,Y,Z
+}
+catch (X e){
+ //lida com a exceção e de X
+}
+catch (Y e){
+//lida com a exceção e de Y
+}
+catch (Z e){
+//lida com a exceção e de Z
+}
+finally{
+ //sempre vai rodar no fim
+}
+```  
+Então o seguinte código funciona assim:
+![](https://www.protechtraining.com/static/bookshelf/java_fundamentals_tutorial/images/TryCatchFinally.png.pagespeed.ce.Yp3kGa30QM.png)
