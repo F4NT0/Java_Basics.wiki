@@ -58,3 +58,24 @@ A exceção para no exato ponto de origem da exceção, a máquina virtual procu
 
 ## Entendendo melhor o finally
 
+O comando finally é utilizado para **forçar** a execução de um trecho de código, mesmo que não ocorra uma exceção, podendo ser executado com ou sem o bloco catch. O bloco de comandos é executado nas seguintes condições:
+* Fim normal do método
+* Instrução _return_ ou _break_
+* Caso uma exceção tenha sido gerada
+
+## Exceções como Objetos
+
+Erros e exceções em Java são Ojetos, possuindo atributos e métodos, onde cada exceção armazena um Strig que informa o tipo de erro ocorrido. Essa String pode ser obtida pelo método getMessage().
+
+Exemplo:
+
+```java
+//...
+catch (ArrayIndexOutOfBoundsException e){
+ System.out.println("Mensagem: " + e.getMessage());
+}
+```
+
+## Propagando Exceções
+
+
