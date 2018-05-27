@@ -22,5 +22,4 @@
 * [Fluxo de Dados em Java](https://github.com/F4NT0/Java_Basics/wiki/Data_Flux)
 * [Escrever Arquivo texto em Java](https://github.com/F4NT0/Java_Basics/wiki/Writing_Files)
 
-![alt text](https://2.bp.blogspot.com/-1_IMIRP7sSE/WiycSW1r8PI/AAAAAAAAAcQ/CdYJmO67XUg7VkFkty4CQysYanZOomAcgCLcBGAs/s1600/Object-Oriente-Programming-Explained-With-Java-Examples-Using-Netbeans.jpg)
-
+![](https://varianto25.com/assets/img/wallpapers/object-oriented-programming/featured.jpg)
