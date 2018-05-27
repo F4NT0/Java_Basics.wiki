@@ -9,7 +9,4 @@
 * [Conhecimento de como funciona uma Linguagem Orientada a Objetos](https://github.com/F4NT0/Java_Basics/wiki/OO)
 * [Conhecimento de como instalar e operar com a linguagem em um Terminal](https://github.com/F4NT0/Java_Basics/wiki/terminal)
 
-
-![alt text](https://i.imgur.com/ArNFQ.gif)
-![alt text](https://i.stack.imgur.com/8NkOQ.gif)
-
+![](https://c.wallhere.com/photos/b5/54/web_development_development_Java-21835.png!d)
