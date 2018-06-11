@@ -73,7 +73,8 @@ public class LendoTexto {
 * Para ler dados formatados, pode-se usar a classe _Scanner_
 * A classe _Scanner_ por padrão separa a entrada por espaços em branco
 * Pode-se especificar um separador especifico, utilizando a classe _Pattern_
-```
+
+```java
 import java.io.IOException;
 import java.nio.charset.Charset;
 import java.nio.file.Files;
@@ -98,6 +99,14 @@ public class LendoPalavras {
 }
 ```
 
+### Lendo o arquivo texto e armazenando as palavras em variáveis
+
+* Iremos ler o seguinte texto:
+```
+Leticia;24;33558787
+```
+* Esse arquivo texto esta formatado na forma `Nome;Idade;Telefone`
+* Podemos ler 
 
 
 
