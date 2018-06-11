@@ -65,3 +65,39 @@ public class LendoTexto {
 
 ```
 
+* Essa forma acima de leitura de arquivo texto vai pegando toda a linha e vai imprimindo na tela
+
+### Leitura de um arquivo texto, lendo palavra por palavra
+
+*Iremos utilizar a Classe **Scanner** para poder ler palavra por palavra do texto criado
+* Para ler dados formatados, pode-se usar a classe _Scanner_
+* A classe _Scanner_ por padrão separa a entrada por espaços em branco
+* Pode-se especificar um separador especifico, utilizando a classe _Pattern_
+```
+import java.io.IOException;
+import java.nio.charset.Charset;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.Scanner;
+
+public class LendoPalavras {
+    public static void main(String[] args) {
+    	Path caminho = Paths.get("Arquivo.txt");
+    	try (Scanner sc = new Scanner(Files.newBufferedReader(caminho,Charset.forName("utf8")))){
+    		String palavra = null;
+    		while(sc.hasNext()) {
+    			palavra = sc.next();
+    			System.out.println("Palavra: " + palavra);
+    		}
+    	}
+    	catch (IOException x) {
+    		System.err.format("Erro!" + x);
+    	}
+    }
+}
+```
+
+
+
+
