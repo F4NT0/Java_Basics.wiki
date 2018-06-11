@@ -20,6 +20,7 @@
 * [Teoria de como Funcionam Exceções](https://github.com/F4NT0/Java_Basics/wiki/exceptions_theory)
 * [Aplicação de Exceções](https://github.com/F4NT0/Java_Basics/wiki/exceptions_capture)
 * [Fluxo de Dados em Java](https://github.com/F4NT0/Java_Basics/wiki/Data_Flux)
-* [Escrever Arquivo texto em Java](https://github.com/F4NT0/Java_Basics/wiki/Writing_Files)
+* [Escrever Arquivos textos em Java](https://github.com/F4NT0/Java_Basics/wiki/Writing_Files)
+* [Lendo Arquivos textos em Java](https://github.com/F4NT0/Java_Basics/wiki/Reading_Files)
 
 ![](https://varianto25.com/assets/img/wallpapers/object-oriented-programming/featured.jpg)
