@@ -3,6 +3,8 @@
 
 # Lambdas
 
+* Lambda vem da Programação Funcional
+
 * Conceito adicionado no Java8
 
 * A grande vantagem de funções lambda é diminuir a quantidade de código necessária para escrever alguma função
@@ -123,3 +125,77 @@ Collections.sort(listaPessoas,(Pessoas pessoa1,Pessoas pessoa2) -> {
 });
 listaPessoas.forEach(p -> System.out.println(p.getNome()))
 ````
+
+# Expressões Lambdas usando Métodos privados
+
+* Como exemplo iremos obter a maior nota de um estudante cujo ano de graduação for 2015
+
+* Utilizando o método privado **.stream()**
+* Utilizando o método privado **.filter()**
+* Utilizando o método privado **.mapToDouble()**
+* Utilizando o método privado **.max()**
+
+* **RESOLUÇÃO:**
+
+```java
+public class Estudante{
+  //Variaveis privada
+  private String nome;
+  private int anoGraduacao;
+  private double nota;
+
+ public Estudante(String n,int ano,double nota){
+    nome = n;
+    anoGraduacao = ano;
+    this.nota = nota;
+  }
+
+  //Getters
+  public String getNome(){return nome;}
+  public int getAno(){return anoGraduacao;}
+  public double getNota(){return nota;}
+}
+```
+
+* **Código natural de resolução:**
+
+```java
+List<Estudante> estudantes = new ArrayList<>();
+double maiorNota = 0.0;
+//usando ForEach
+for(Estudante estudante : estudantes){
+  if(estudante.getAno() == 2015){
+    if(estudante.getNota() > maiorNota){
+      maiorNota = estudante.getNota();
+    }
+  }
+}
+```
+
+* **Código usando Classes internas anônimas**
+
+```java
+List<Estudante> estudantes = new ArrayList<>();
+double maiorNota
+               = estudantes.stream().filter(new Predicate<Estudante>() {
+                   @Override
+                   public boolean test(Estudante estudante){
+                      return estudante.getAno() == 2015;
+                   }
+               }).mapToDouble(new ToDoubleFunction<Estudante>() {
+                   @Override
+                   public double applyAsDouble(Estudante estudante){
+                     return estudante.getNota();
+                   }
+               }).max().getAsDouble();
+```
+
+* **Agora código usando Expressões Lambdas:**
+```java
+List<Estudante> estudantes = new ArrayList<>();
+double maiorNota = estudantes.stream()
+      .filter(e -> e.getAno() == 2015)
+      .mapToDouble(Estudante::getNota())
+      .max().getAsDouble();
+
+```
