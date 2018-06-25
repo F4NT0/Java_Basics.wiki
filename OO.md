@@ -22,6 +22,7 @@
 * [Fluxo de Dados em Java](https://github.com/F4NT0/Java_Basics/wiki/Data_Flux)
 * [Escrever Arquivos textos em Java](https://github.com/F4NT0/Java_Basics/wiki/Writing_Files)
 * [Lendo Arquivos textos em Java](https://github.com/F4NT0/Java_Basics/wiki/Reading_Files)
+* [Utilizando Conjuntos em Java(Set,HashSet,TreeSet)](https://github.com/F4NT0/Java_Basics/wiki/collections_conjuntos)
 * [Utilizando a API stream do Java](https://github.com/F4NT0/Java_Basics/wiki/API_streams)
 * [Utilizando Lambdas](https://github.com/F4NT0/Java_Basics/wiki/Lambdas)
 * [Referencia de Métodos](https://github.com/F4NT0/Java_Basics/wiki/Referencia_Metodos)
