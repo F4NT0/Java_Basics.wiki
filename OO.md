@@ -1,7 +1,7 @@
 |[Home](Home)|[Básico](basic)|[Orientação a Objetos](OO)|[Info para Terminais](terminal)
 |---|---|---|---|
 
-# Bem vindo a Parte de Orientação a Objeto
+# Bem vindo a Parte de Orientação a Objetos
 
 **OBS:** Para esta Parte fazer sentido é necessário saber o Básico da Linguagem Java
 
