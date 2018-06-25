@@ -144,7 +144,7 @@ Collections.sort(listaPessoas,(Pessoas pessoa1,Pessoas pessoa2) -> {
 listaPessoas.forEach(p -> System.out.println(p.getNome()))
 ````
 
-# Expressões Lambdas usando Métodos privados
+# Expressões Lambdas usando a API java.util.stream
 
 * Como exemplo iremos obter a maior nota de um estudante cujo ano de graduação for 2015
 
