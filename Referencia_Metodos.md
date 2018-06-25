@@ -1,3 +1,6 @@
+[Retornar](OO)
+|---|
+
 # Referencia para Métodos
 
 * Java aceita tanto uma expressão lambda quanto uma referência para um método
