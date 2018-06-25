@@ -70,3 +70,27 @@ IMPORTANTE:
 |Contagem| average() | Retorna a média aritmética dos elementos do stream com um Optional
 |Contagem| sum() | Retorna a soma dos elementos do stream
 
+## Optional<T>
+
+* Optional Representa um objeto cujo valor pode ser null
+* Proteção contra a necessidade de usar testes por null para evitar NullPointerException
+* Métodos usados pelo Optional<T>
+  * isPresent() = verifica se existe um objeto diferente de null
+  * get() = retorna o objeto, se ele não é null
+  * orElse() = retorna um outro objeto ao invés de null
+  * ifPresent() = executa um código se existe um objeto diferente de null
+  
+## Padrão Map-Reduce
+
+* Mapeamento são operações intermediárias que projetam elementos de uma stream em outra forma através de uma função
+* Ex: Selecionar um valor de um objeto,calcular um valor sobre um objeto
+
+* Reduções são operações terminais que tomam uma sequẽncia de elementos de entrada e os combinam, através da aplicação sucessiva de uma operação, em um único resultado
+* Ex: calcular somatórios,gerar lista de elementos
+
+## Streams de Primitivos
+
+* Por padrão, Os streams são de Object
+* Para evitar de abrir e fechar várias vezes (_boxing_ e _unboxing_) foram fornecidos implementações para streams sobre tipos primitivos
+* Ex: IntStream,LongStream,DoubleStream
+* O principal método são aqueles usados em map: .mapToDouble()
