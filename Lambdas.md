@@ -16,15 +16,31 @@
 * As funções lambdas em Java tem a sintaxe definica como:
     * (argumento) -> (corpo) 
     
+* Existem tipos de Expressões Lambdas:
+
+|Tipo|Descrição|
+|----|---------|
+|Function|Recebe um parâmetro e produz um resultado qualquer
+|Predicate|Recebe um parâmetro e produz um booleano
+|BinaryOperator|Recebe dois parâmetros do mesmo tipo e produz um resultado do mesmo tipo
+|Consumer|Recebe um parâmetro e não produz resultado
+|Supplier|Não recebe parâmetros e produz um resultado
+
 * Exemplo de Expressão Lambda Simples:
 
 ```java
- (int a,int b) -> {return a + b;}
+ (int a,int b) -> a + b; //TIPO DE EXPRESSÃO LAMBDA: BinaryOperator
  
- () -> System.out.println("Hello World");
+ () -> new Object() // TIPO DE EXPRESSÃO LAMBDA: Supplier
 
  
-(String s) -> {System.out.println(s);}
+(String s) -> {System.out.println(s);} //TIPO DE EXPRESSÃO LAMBDA: Consumer
+
+(int x) -> x++; //TIPO DE EXPRESSÃO LAMBDA: Function
+
+(double x, double y) -> x+y; //TIPO DE EXPRESSÃO LAMBDA: BinaryOperator
+
+
 
 ```
 
@@ -32,6 +48,8 @@
 * A função lambda pode ter nenhum ou vários comandos
 * Se tiver somente um comando, as chaves não são obrigatórias
 * Se nada for retornado a função retorna um void
+* Uma expressão Lambda resulta em um elemento manipulável
+* 
 
 # Threads
 
