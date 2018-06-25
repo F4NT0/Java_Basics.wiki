@@ -23,5 +23,6 @@
 * [Escrever Arquivos textos em Java](https://github.com/F4NT0/Java_Basics/wiki/Writing_Files)
 * [Lendo Arquivos textos em Java](https://github.com/F4NT0/Java_Basics/wiki/Reading_Files)
 * [Utilizando Lambdas](https://github.com/F4NT0/Java_Basics/wiki/Lambdas)
+* [Referencia de Métodos](https://github.com/F4NT0/Java_Basics/wiki/Referencia_Metodos)
 
 ![](https://varianto25.com/assets/img/wallpapers/object-oriented-programming/featured.jpg)
