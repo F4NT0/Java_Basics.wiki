@@ -25,7 +25,7 @@
 * [utilizando a interface Map](https://github.com/F4NT0/Java_Basics/wiki/Interface-Map)
 * [Utilizando Conjuntos em Java(Set,HashSet,TreeSet)](https://github.com/F4NT0/Java_Basics/wiki/collections_conjuntos)
 * [Utilizando a API stream do Java](https://github.com/F4NT0/Java_Basics/wiki/API_streams)
-* [Utilizando Lambdas](https://github.com/F4NT0/Java_Basics/wiki/Lambdas)
+* [Utilizando Lambdas(Exemplo de ForEach incluso)](https://github.com/F4NT0/Java_Basics/wiki/Lambdas)
 * [Referencia de Métodos](https://github.com/F4NT0/Java_Basics/wiki/Referencia_Metodos)
 
 ![](https://varianto25.com/assets/img/wallpapers/object-oriented-programming/featured.jpg)
