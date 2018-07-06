@@ -38,8 +38,8 @@ Usaremos um bloco _try_ com recursos para simplificar o tratamento de exceções
 ```java
 Paths path1 = Paths.get("teste.txt");
 try(PrintWriter escrevendo = new PrintWriter(Files.newBufferedWriter(path1,Charset.forName("utf8")))){
- writer.println("Escrevendo uma linha de texto");
- writer.println("Escrevendo outra linha de texto");
+ escrevendo.println("Escrevendo uma linha de texto");
+ escrevendo.println("Escrevendo outra linha de texto");
 }
 catch(IOException e){
  System.err.format("Erro de Entrada e Saida: %s%n", e);
