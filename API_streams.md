@@ -43,32 +43,33 @@ IMPORTANTE:
 
 ### Operações sobre Stream
 
-|Tipo|Método|Descrição|
-|----|------|---------|
-|Filtragem|distinct()|Retorna um stream sem elementos duplicados
-|Filtragem|filter(parâmetro)|Retorna um stream cujos elementos retornam true para o parâmetro definido
-|Paginação|skip(valor)|Retorna um stream que "pula" os elementos do stream de entrada usando o numero entrado como parametro
-|Paginação|limit(valor)|Retorna um stream que possui somente os elementos de entrada do stream de entrada sendo o tamanho definido como parâmetro
-|Ordenação|sorted()|Retorna um stream ordenado de acordo com a ordenação natural(comparable)
-|Ordenação|sorted(Comparator c)| Retorna um stream ordenado de acordo com a ordenação implementada no comparador c
-|Busca e Seleção| findFirst(Predicate p)|Retorna o primeiro elemento que satisfaz o predicado p
-|Busca e Seleção| findAny(Predicate p)| Retorna o primeiro elemento que satisfaz o predicado p mas de streams paralelos
-|Busca e Seleção| allMatch(Predicate p)| Retorna true se todos os elementos satisfazem o predicado p
-|Busca e Seleção| anyMatch(Predicate p)| Retorna true se qualquer elemento satisfaz o predicado p
-|Busca e Seleção| noneMatch(Predicate p)| Retorna true se nenhum elemento satisfaz o predicado p
-|Iteração| forEach(Consumer c) | Realiza uma ação sobre cada elemento do stream
-|Iteração| forEachOrdered(Consumer c) | Realiza uma ação sobre cada elemento do stream e garante que a ordem dos elementos é respeitada no caso de um stream paralelo
-|Mapeamento| map(Function f)| Retorna um stream de objetos resultantes da função f aplicada a cada objeto do stream de entrada
-|Mapeamento| mapToInt/mapToDouble/mapToLong| Versões de map() especializadas para gerar tipos especificos
-|Mapeamento| flatMap(Function f)| Realiza "achatamento" de múltiplos streams gerados pela função f em um único
-|Redução| reduce(BinaryOperator a) | Executa uma redução sobre um stream através da composição da função expressa pela função associativa representada pelo acumulador a  e retorna um valor Optional
-|Redução| collect(Collector c)| Executa uma redução sobre um stream através da composição das funções expressas pelo coletor c e retorna o resultado
-|Redução| toArray()/toList()/toSet() | Retorna uma coleção específica contendo os elementos do stream
-|Contagem| count() | Retorna o número de elementos do stream
-|Contagem| max(),max(Comparator c)| Retorna o maior elemento do stream com um Optional
-|Contagem| min(),min(Comparator c)| Retorna o menor elemento do stream com um Optional
-|Contagem| average() | Retorna a média aritmética dos elementos do stream com um Optional
-|Contagem| sum() | Retorna a soma dos elementos do stream
+|Tipo|Método|Descrição|Tipo de Operação
+|----|------|---------|----------------|
+|Filtragem|distinct()|Retorna um stream sem elementos duplicados|Intermediária
+|Filtragem|range(valorInicial,valorFinal+1)|Retorna os valores existentes entre os dois parâmetros,sendo o valor final um acima do desejado|Intermediário
+|Filtragem|filter(parâmetro)|Retorna um stream cujos elementos retornam true para o parâmetro definido|Intermediário
+|Paginação|skip(valor)|Retorna um stream que "pula" os elementos do stream de entrada usando o numero entrado como parametro|Intermediário
+|Paginação|limit(valor)|Retorna um stream que possui somente os elementos de entrada do stream de entrada sendo o tamanho definido como parâmetro|Intermediário
+|Ordenação|sorted()|Retorna um stream ordenado de acordo com a ordenação natural(comparable)|Intermediário
+|Ordenação|sorted(Comparator c)| Retorna um stream ordenado de acordo com a ordenação implementada no comparador c| Intermediário
+|Busca e Seleção| findFirst(Predicate p)|Retorna o primeiro elemento que satisfaz o predicado p| Intermediário
+|Busca e Seleção| findAny(Predicate p)| Retorna o primeiro elemento que satisfaz o predicado p mas de streams paralelos| Intermediário
+|Busca e Seleção| allMatch(Predicate p)| Retorna true se todos os elementos satisfazem o predicado p| Intermediário
+|Busca e Seleção| anyMatch(Predicate p)| Retorna true se qualquer elemento satisfaz o predicado p| Intermediário
+|Busca e Seleção| noneMatch(Predicate p)| Retorna true se nenhum elemento satisfaz o predicado p| Intermediário
+|Iteração| forEach(Consumer c) | Realiza uma ação sobre cada elemento do stream| Terminal
+|Iteração| forEachOrdered(Consumer c) | Realiza uma ação sobre cada elemento do stream e garante que a ordem dos elementos é respeitada no caso de um stream paralelo| Intermediário
+|Mapeamento| map(Function f)| Retorna um stream de objetos resultantes da função f aplicada a cada objeto do stream de entrada| Intermediário
+|Mapeamento| mapToInt/mapToDouble/mapToLong| Versões de map() especializadas para gerar tipos especificos| Intermediário
+|Mapeamento| flatMap(Function f)| Realiza "achatamento" de múltiplos streams gerados pela função f em um único | Intermediário
+|Redução| reduce(BinaryOperator a) | Executa uma redução sobre um stream através da composição da função expressa pela função associativa representada pelo acumulador a  e retorna um valor Optional| Terminal
+|Redução| collect(Collector c)| Executa uma redução sobre um stream através da composição das funções expressas pelo coletor c e retorna o resultado| Terminal
+|Redução| toArray()/toList()/toSet() | Retorna uma coleção específica contendo os elementos do stream| Terminal
+|Contagem| count() | Retorna o número de elementos do stream| Terminal
+|Contagem| max(),max(Comparator c)| Retorna o maior elemento do stream com um Optional| Terminal
+|Contagem| min(),min(Comparator c)| Retorna o menor elemento do stream com um Optional| Terminal
+|Contagem| average() | Retorna a média aritmética dos elementos do stream com um Optional| Terminal
+|Contagem| sum() | Retorna a soma dos elementos do stream| Terminal
 
 ## Optional<T>
 
